@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# VS Code
+.vscode/
+
+# PyTorch model (large files)
+*.pt
+
+# Data
+data/
+
+# Debug temp images
+debug_steps/
+
+# Windows
+Thumbs.db
+.DS_Store
